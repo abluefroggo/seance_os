@@ -51,7 +51,7 @@ PID     PROCESS
 	},
 	"first_contact":{
 		"speaker": "PID-0001",
-		"expression": "suprised",
+		"expression": "surprised",
 		"text": """Wow! Oh, hiii :D
 		What?!?! a new user on [b]seance_os[/b]?!? 
 		Who are you? How did you get here? 

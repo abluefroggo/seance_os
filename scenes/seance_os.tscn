@@ -17,6 +17,8 @@ shader_parameter/scanline_count = 129.34400376884
 shader_parameter/curvature = 0.05
 shader_parameter/vignette_strength = 0.35
 
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_e4n3w"]
+
 [node name="SeanceOS" type="Control" unique_id=350571569]
 layout_mode = 3
 anchors_preset = 15
@@ -52,3 +54,11 @@ layout_mode = 0
 offset_right = 960.0
 offset_bottom = 720.0
 mouse_filter = 2
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=242743449]
+
+[node name="Flash" type="ColorRect" parent="." unique_id=1247969364]
+material = SubResource("ShaderMaterial_e4n3w")
+layout_mode = 0
+offset_right = 955.0
+offset_bottom = 713.0
